@@ -1,5 +1,5 @@
-Lab 1: Exploiting an API Endpoint Using Documentation
-Objective
+# Lab 1: Exploiting an API Endpoint Using Documentation
+## Objective
 
 Understand how API documentation can help security testers discover available endpoints and identify potentially vulnerable functionality.
 Concepts Learned
@@ -14,7 +14,7 @@ Concepts Learned
 
     API security testing
 
-Methodology
+# Methodology
 
     Explored the application's available API documentation.
 
@@ -26,7 +26,7 @@ Methodology
 
     Used the discovered functionality to complete the lab.
 
-Key Learning
+# Key Learning
 
 API documentation can expose information about an application's available endpoints, supported HTTP methods and functionality.
 
@@ -43,7 +43,7 @@ Security Recommendations
 
     Regularly review API documentation and exposed functionality.
 
-Lab 2: Finding and Exploiting an Unused API Endpoint
+## Lab 2: Finding and Exploiting an Unused API Endpoint
 Objective
 
 Understand how unused or deprecated API endpoints can introduce security risks and increase an application's attack surface.
@@ -59,7 +59,7 @@ Concepts Learned
 
     Backend security testing
 
-Methodology
+# Methodology
 
     Investigated the application's API functionality.
 
@@ -71,7 +71,7 @@ Methodology
 
     Identified and exploited the exposed functionality to complete the lab.
 
-Key Learning
+# Key Learning
 
 An API endpoint does not automatically become inaccessible just because the frontend stops using it.
 
@@ -108,4 +108,4 @@ The major concepts I learned:
 
     API security testing requires examining backend functionality, not just the visible user interface.
 
-Key Takeaway: Never assume that an API is secure simply because its endpoints are undocumented or unused by the frontend.
+## Key Takeaway: Never assume that an API is secure simply because its endpoints are undocumented or unused by the frontend.
