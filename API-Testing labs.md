@@ -4,15 +4,11 @@
     Understand how API documentation can help security testers discover available endpoints and identify potentially vulnerable functionality.
     Concepts Learned
 
-    API endpoint discovery
-
-    API documentation
-
-    HTTP methods
-
-    Attack surface identification
-
-    API security testing
+    . API endpoint discovery
+    . API documentation
+    .  HTTP methods
+    . Attack surface identification
+    .  API security testing
 
 ## Methodology
 
