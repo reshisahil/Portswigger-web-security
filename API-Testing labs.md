@@ -1,8 +1,8 @@
 # Lab 1: Exploiting an API Endpoint Using Documentation
 ## Objective
 
-Understand how API documentation can help security testers discover available endpoints and identify potentially vulnerable functionality.
-Concepts Learned
+    Understand how API documentation can help security testers discover available endpoints and identify potentially vulnerable functionality.
+    Concepts Learned
 
     API endpoint discovery
 
@@ -14,7 +14,7 @@ Concepts Learned
 
     API security testing
 
-# Methodology
+## Methodology
 
     Explored the application's available API documentation.
 
@@ -26,14 +26,14 @@ Concepts Learned
 
     Used the discovered functionality to complete the lab.
 
-# Key Learning
+## Key Learning
 
-API documentation can expose information about an application's available endpoints, supported HTTP methods and functionality.
+    API documentation can expose information about an application's available endpoints, supported HTTP methods and functionality.
 
-This information can help security testers identify additional attack surfaces that might not be visible through normal frontend interactions.
+    This information can help security testers identify additional attack surfaces that might not be visible through normal frontend interactions.
 
-An endpoint being documented or accessible does not mean that users are authorized to perform every operation it supports. Proper authentication and authorization checks must be enforced server-side.
-Security Recommendations
+    An endpoint being documented or accessible does not mean that users are authorized to perform every operation it supports. Proper authentication and authorization checks must be enforced server-side.
+    Security Recommendations
 
     Avoid exposing sensitive API documentation unnecessarily.
 
@@ -43,11 +43,11 @@ Security Recommendations
 
     Regularly review API documentation and exposed functionality.
 
-## Lab 2: Finding and Exploiting an Unused API Endpoint
-Objective
+# Lab 2: Finding and Exploiting an Unused API Endpoint
+    Objective
 
-Understand how unused or deprecated API endpoints can introduce security risks and increase an application's attack surface.
-Concepts Learned
+    Understand how unused or deprecated API endpoints can introduce security risks and increase an application's attack surface.
+    Concepts Learned
 
     API endpoint enumeration
 
@@ -59,7 +59,7 @@ Concepts Learned
 
     Backend security testing
 
-# Methodology
+## Methodology
 
     Investigated the application's API functionality.
 
@@ -71,16 +71,13 @@ Concepts Learned
 
     Identified and exploited the exposed functionality to complete the lab.
 
-# Key Learning
+## Key learning
+    Applications may retain older, unused or deprecated endpoints that remain accessible to external clients.
 
-An API endpoint does not automatically become inaccessible just because the frontend stops using it.
+    These endpoints can introduce security risks, particularly when they have outdated or inconsistent security controls.
 
-Applications may retain older, unused or deprecated endpoints that remain accessible to external clients.
-
-These endpoints can introduce security risks, particularly when they have outdated or inconsistent security controls.
-
-Security testers should investigate both actively used and unused API endpoints.
-Security Recommendations
+    Security testers should investigate both actively used and unused API endpoints.
+    Security Recommendations
 
     Remove obsolete and unnecessary API endpoints.
 
@@ -92,11 +89,11 @@ Security Recommendations
 
     Include unused endpoints in security assessments.
 
-Overall Takeaways
+    Overall Takeaways
 
-These two labs helped me understand the importance of API endpoint discovery during security assessments.
+    These two labs helped me understand the importance of API endpoint discovery during security assessments.
 
-The major concepts I learned:
+    The major concepts I learned:
 
     API documentation can reveal additional application functionality.
 
