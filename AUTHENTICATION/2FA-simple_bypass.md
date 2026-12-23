@@ -2,7 +2,7 @@
 
 **Lab:** Access Carlos's account with his password but without his 2FA code.
 
-**Bug:** The server treats the user as logged in after the password and never checks that the 2FA code was entered. ( the victims credentials wre givin)
+**Bug:** The server treats the user as logged in after the password and never checks that the 2FA code was entered. ( the victims credentials were given)
 
 **How I solved it:**
 1. Logged in as `wiener` and noted the account page URL, `/my-account`.
