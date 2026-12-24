@@ -1,26 +1,21 @@
 # Lab 1: Exploiting an API Endpoint Using Documentation
 ## Objective
 
-    Understand how API documentation can help security testers discover available endpoints and identify potentially vulnerable functionality.
-    Concepts Learned
+Understand how API documentation can help security testers discover available endpoints and identify potentially vulnerable functionality.
+Concepts Learned
 
-    . API endpoint discovery
-    . API documentation
-    .  HTTP methods
-    . Attack surface identification
-    .  API security testing
+- API endpoint discovery
+- API documentation
+- HTTP methods
+- Attack surface identification
+- API security testing
 
 ## Methodology
-
-    Explored the application's available API documentation.
-
-    Examined the documented API endpoints and their supported operations.
-
-    Identified an endpoint that exposed functionality not readily accessible through the normal application interface.
-
-    Analysed the endpoint and its behaviour using HTTP requests.
-
-    Used the discovered functionality to complete the lab.
+- Explored the application's available API documentation.
+- Examined the documented API endpoints and their supported operations.
+- Identified an endpoint that exposed functionality not readily accessible through the normal application interface.
+- Analysed the endpoint and its behaviour using HTTP requests.
+- Used the discovered functionality to complete the lab.
 
 ## Key Learning
 
