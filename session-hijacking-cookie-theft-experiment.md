@@ -1,7 +1,7 @@
 # What I Learned by Trying to Hijack My Own Sessions
 ## Why I did this
 
-A relative of mine recently had almost every account he uses — Gmail, Outlook, LinkedIn — compromised after installing a third-party tool. He had to reset every password, and his 2FA didn't stop it. That surprised me: if 2FA is supposed to be strong, how did the attacker get in anyway?
+One uncle recently had almost every account he uses — Gmail, Outlook, LinkedIn — compromised after installing a third-party tool. He had to reset every password, and his 2FA didn't stop it. That surprised me: if 2FA is supposed to be strong, how did the attacker get in anyway?
 
 I'd read the term "session hijacking" before, but I wanted to actually see it work instead of just explaining it in theory. So I tested it on my own accounts, across different browser profiles.
 
