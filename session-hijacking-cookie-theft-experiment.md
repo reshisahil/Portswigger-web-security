@@ -61,6 +61,21 @@ This is the same technique behind real-world incidents where infostealer malware
 - Re-authentication for sensitive actions — even with a hijacked session, critical actions (changing a password, adding a payment method) ask for the password again.
 - Remote session logout ("sign out of all devices") — invalidates a stolen cookie server-side, even if the attacker still has the value.
 
+
+## If this happens to you: what to do immediately-
+
+If you suspect your accounts have been accessed this way (unexpected logins, password reset emails you didn't request, OTPs you didn't ask for), act in this order:
+
+-**Don't use the infected device for anything sensitive.** If you installed unfamiliar or cracked software and now see suspicious activity, assume that device is compromised. Ideally wipe and reinstall the OS once you've backed up essential files.
+-**Change your email password first, from a clean/different device. Email usually controls password resets for everything else, so it's the most important account to secure.
+Sign out of all active sessions, not just change the password. Most services have a "Sign out of all devices" or "Manage sessions" option (Google: Security → Your devices; similar on Outlook, LinkedIn, etc.). This invalidates the stolen cookie server-side — changing the password alone doesn't always do that.
+Check for anything the attacker may have set up, especially in email: forwarding rules, filters, recovery email/phone changes. Attackers often add rules that hide security alerts in spam so you don't notice.
+Change passwords on other important accounts, especially banking, UPI apps, and anywhere you reuse a password.
+Turn on 2FA via an authenticator app (not SMS) going forward, and avoid installing cracked or unverified third-party software, which is the most common way this kind of theft happens in the first place.
+In India, report it at cybercrime.gov.in or by calling 1930 if money or sensitive accounts were affected.
+
+
+
 ## Disclaimer
 
 All testing was done only on my own accounts, across my own browser profiles, for learning purposes. No other person's account, device, or data was involved.
