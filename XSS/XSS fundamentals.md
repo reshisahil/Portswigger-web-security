@@ -4,7 +4,7 @@
 
 Cross-Site Scripting (XSS) is a web application vulnerability that allows attackers to inject malicious JavaScript into a webpage, which executes in another user's browser.
 
-It generally occurs when an application handles untrusted input unsafely and allows it to be interpreted as executable browser content.
+It generally occurs when an application handles untrusted input unsafely like it does not validate the user inputs properly eventually allows malicious url s inject in victim s browser and then ends up stealing login credentials by displaying fake login pages or stealing session cookies.
 
 ## 2. Types of XSS
 
@@ -81,5 +81,3 @@ Depending on the application and security controls, XSS may allow attackers to:
 ## 7. Key Takeaway
 
 XSS is not simply about injecting JavaScript. It is about understanding how untrusted data travels through an application and how the browser interprets that data.
-
-**Learning resources:** [PortSwigger Web Security Academy – Cross-Site Scripting](https://portswigger.net/web-security/cross-site-scripting)
