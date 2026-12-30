@@ -24,7 +24,7 @@ It generally occurs when an application handles untrusted input unsafely like it
 - Occurs due to unsafe handling of user-controlled data in client-side JavaScript.
 - Does not necessarily require the server to reflect the malicious input.
 - Often involves unsafe DOM manipulation.
-- **happens on the server side**
+- **happens on the client side**
 
 ## 3. Sources and Sinks
 
