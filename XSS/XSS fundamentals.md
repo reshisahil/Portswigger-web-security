@@ -13,6 +13,7 @@ It generally occurs when an application handles untrusted input unsafely like it
 - Usually involves URL parameters or form inputs.
 - An attacker can craft a malicious URL and trick a victim into opening it.
 - JavaScript executes in the victim's browser when the vulnerable response is processed.
+- or in simple words **lets say i found an xss vulnerability on a webpage, i injected a malicious link in a search bar and it gets reflected in the url alright now i take that url and send it to the victim, whne they click it the server allows it and display the webpage in the victim s browser**
 
 ### B. Stored XSS (Persistent XSS)
 - Occurs when malicious input is stored on the server, usually in a database.
