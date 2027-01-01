@@ -32,4 +32,4 @@ Impact
 
 ## Key Takeaway
 
-    The request body is an attack surface. Compare what you send vs. what the response echoes back to find hidden fields — then try adding them. Mass assignment is additive: keep the request valid and append the privileged field.
+The request body is an attack surface. Compare what you send vs. what the response echoes back to find hidden fields — then try adding them. Mass assignment is additive: keep the request valid and append the privileged field.
